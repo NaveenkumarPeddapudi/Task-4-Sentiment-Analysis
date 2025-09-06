@@ -1,0 +1,11 @@
+
+--- Insights ---
+1. Logistic Regression achieved:
+   - Train Accuracy: 1.00
+   - Test Accuracy: 1.00
+
+2. Positive words: 'love', 'excellent', 'fantastic'.
+3. Negative words: 'worst', 'terrible', 'poor'.
+4. Neutral reviews: 'okay', 'average'.
+
+5. Model is reliable but could be improved with advanced deep learning (LSTM, BERT).

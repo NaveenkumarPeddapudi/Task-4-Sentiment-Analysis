@@ -1,0 +1,4 @@
+Review: I really enjoyed the concert last night! --> Sentiment: positive
+Review: The service was horrible and slow. --> Sentiment: negative
+Review: The product is average, nothing special. --> Sentiment: neutral
+Review: The design looks beautiful but performance is poor. --> Sentiment: positive
