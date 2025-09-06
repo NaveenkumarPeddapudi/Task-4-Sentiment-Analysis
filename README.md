@@ -9,25 +9,21 @@ DOMAIN: Data Analysis
 DURATION: 4 WEEEKS
 
 MENTOR: NEELA SANTOSH
- **Task 4: Sentiment Analysis (CodTech Internship)** project:
-
----
-
-# Sentiment Analysis - CodTech Internship Task 4
+ # Sentiment Analysis - CodTech Internship Task 4
 
 **Author:** Naveenkumar
 **Date:** 2025
-
+**Project Location:** `Task-4/`
 
 ---
 
 ## Project Overview
 
-This project performs **sentiment analysis** on a dataset of 5000 textual reviews. The goal is to classify reviews as **positive, negative, or neutral** using a **Logistic Regression** model.
+This project performs **sentiment analysis** on a dataset of 5000 textual reviews. It classifies reviews as **positive, negative, or neutral** using **Logistic Regression**.
 
-The project includes:
+It includes:
 
-* Data preprocessing and cleaning
+* Data cleaning
 * Exploratory Data Analysis (EDA)
 * TF-IDF vectorization
 * Model training, evaluation, and visualization
@@ -39,45 +35,48 @@ The project includes:
 
 1. **Data Cleaning**
 
-   * Converts text to lowercase
-   * Removes URLs and special characters
-   * Removes extra whitespace
+   * Lowercase conversion
+   * URL and special character removal
+   * Extra whitespace removal
 
 2. **Exploratory Data Analysis (EDA)**
 
-   * Sentiment distribution plot
-   * WordClouds for positive and negative reviews
+   * Sentiment distribution chart
+
+   ![Sentiment Distribution](sentiment_distribution.png)
+
+   * WordClouds:
+
+   **Positive Reviews**
+   ![Positive WordCloud](wordcloud_positive.png)
+
+   **Negative Reviews**
+   ![Negative WordCloud](wordcloud_negative.png)
 
 3. **Machine Learning**
 
-   * TF-IDF vectorization with a maximum of 2000 features
-   * Logistic Regression for sentiment classification
-   * Train/test split with 80/20 ratio
-   * Evaluation using accuracy, confusion matrix, and classification report
+   * TF-IDF vectorization (max 2000 features)
+   * Logistic Regression for classification
+   * Train/test split (80/20)
+   * Evaluation using accuracy, confusion matrix, classification report
 
 4. **Visualizations**
 
-   * Sentiment distribution bar chart
-   * WordClouds for positive and negative reviews
-   * Confusion matrix heatmap
-   * Train vs Test accuracy bar chart
+   * Confusion Matrix:
+
+   ![Confusion Matrix](confusion_matrix.png)
+
+   * Train vs Test Accuracy:
+
+   ![Accuracy Comparison](accuracy_comparison.png)
 
 5. **Predictions on New Reviews**
 
-   * Supports prediction on custom text reviews
-   * Saves results to `predictions.txt`
-
-6. **Conclusion**
-
-   * Summarizes insights and model performance
-   * Highlights common positive, negative, and neutral words
-   * Suggests possible improvements with deep learning models (LSTM, BERT)
+   * Save results to `predictions.txt`
 
 ---
 
 ## Dependencies
-
-The following Python packages are required:
 
 ```bash
 pandas
@@ -88,7 +87,7 @@ scikit-learn
 wordcloud
 ```
 
-Install them using:
+Install with:
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn wordcloud
@@ -101,17 +100,17 @@ pip install pandas numpy matplotlib seaborn scikit-learn wordcloud
 ```
 Task-4/
 │
-├─ sentiment_dataset_5000.csv      # Dataset file
-├─ task4_sentiment_analysis.py     # Main Python script
-├─ sentiment_distribution.png      # Sentiment distribution chart
-├─ wordcloud_positive.png          # WordCloud of positive reviews
-├─ wordcloud_negative.png          # WordCloud of negative reviews
-├─ confusion_matrix.png            # Confusion matrix heatmap
-├─ accuracy_comparison.png         # Train vs Test accuracy chart
-├─ model_evaluation.txt            # Model evaluation results
-├─ predictions.txt                 # Predictions on new reviews
-├─ conclusion.txt                  # Summary and insights
-└─ README.md                       # This file
+├─ sentiment_dataset_5000.csv
+├─ task4_sentiment_analysis.py
+├─ sentiment_distribution.png
+├─ wordcloud_positive.png
+├─ wordcloud_negative.png
+├─ confusion_matrix.png
+├─ accuracy_comparison.png
+├─ model_evaluation.txt
+├─ predictions.txt
+├─ conclusion.txt
+└─ README.md
 ```
 
 ---
@@ -119,14 +118,14 @@ Task-4/
 ## How to Run
 
 1. Place `sentiment_dataset_5000.csv` in the same folder as the script.
-2. Update the `save_path` in the script if needed.
+2. Update `save_path` if needed.
 3. Run the script:
 
 ```bash
 python task4_sentiment_analysis.py
 ```
 
-4. All outputs (plots, evaluation, predictions, conclusion) will be saved automatically in the `Task-4` folder.
+All outputs will be saved automatically in the folder.
 
 ---
 
@@ -143,13 +142,12 @@ python task4_sentiment_analysis.py
 
 ## Insights
 
-* Logistic Regression achieved **high accuracy** for positive and negative sentiments.
-* Positive words: `love`, `excellent`, `fantastic`
-* Negative words: `worst`, `terrible`, `poor`
-* Neutral reviews contain words like `okay` and `average`
-* Model performance can be further improved using **deep learning approaches** (LSTM, BERT).
+* Logistic Regression achieved high accuracy for positive and negative sentiments.
+* Common Positive words: `love`, `excellent`, `fantastic`
+* Common Negative words: `worst`, `terrible`, `poor`
+* Neutral reviews often contain `okay`, `average`
+* Model performance can improve using **LSTM or BERT**
 
 ---
 
 **Project completed as part of CodTech Internship Task 4**
-
